@@ -1,0 +1,21 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "pushnotification-d5f8d",
+          "appId": "1:921826437763:android:6c182f5efcc765912849b6",
+          "fileOutput": "android/app/google-services.json"
+        }
+      }
+    },
+    "dart": {
+      "lib/firebase_options.dart": {
+        "projectId": "pushnotification-d5f8d",
+        "configurations": {
+          "android": "1:921826437763:android:6c182f5efcc765912849b6"
+        }
+      }
+    }
+  }
+}
